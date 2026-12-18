@@ -1,0 +1,48 @@
+
+Smart Gateways Smart Meter Gateway v2026120201 Default Credentials
+
+
+Vendor: Smart Gateways B.V.
+Product web page: https://www.smartgateways.nl
+Affected version: Firmware: 2026120201 (DSMR4+5)
+                            2026100601
+                            2026060802 (DSMR4+5)
+                            2026022501
+                            2025070303 (DSMR2)
+                            2025070302 (DSMR4+5)
+                            2024012301
+                            2023110101 (DSMR4+5-DISPLAY)
+                            2023032201
+
+Summary: Introducing the Smart Meter WiFi Gateway – your ultimate
+energy consumption manager! Keep track of your energy usage and
+monitor your solar panels' production with ease. With its cutting-edge
+features, you can now detect standby consumers and even keep tabs
+on your car's charging station consumption. Take your energy-saving
+game to the next level by seamlessly connecting the Smart Meter WiFi
+Gateway to your home automation system. Get instant access to valuable
+insights and discover areas where you can save more energy and reduce
+your carbon footprint. Just connect the gateway to your smart meter
+and login to the online dashboard on your phone, tablet or macbook.
+
+Desc: The smart meter gateway ships with default credentials that
+remain active after installation and commissioning without enforcing
+a mandatory password change.
+
+Tested on: webserver
+
+
+Vulnerability discovered by Gjoko 'LiquidWorm' Krstic
+                            @zeroscience
+
+
+Advisory ID: ZSL-2026-6040
+Advisory URL: https://www.zeroscience.mk/#/advisories/ZSL-2026-6040
+
+
+30.09.2026
+
+--
+
+
+admin:smartgateways
